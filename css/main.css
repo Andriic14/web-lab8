@@ -975,6 +975,7 @@
         white-space: nowrap;
     }
 }
+
 /* Стан «недоступно» (ЛР8) */
 @layer components {
     .movie-card__spec--availability {
@@ -993,5 +994,30 @@
 
     .movie-card[data-available="false"] img {
         filter: grayscale(1);
+    }
+}
+
+/* Дії в картках (ЛР8) */
+@layer components {
+    .favorites-counter {
+        margin-block: var(--space-s) 0;
+        font-weight: bold;
+    }
+
+    .movie-card__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-s);
+    }
+
+    .movie-card__description {
+        margin: 0;
+    }
+
+    .movie-card__actions button[aria-pressed="true"],
+    .movie-card__actions button[aria-expanded="true"] {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 1px;
+        font-weight: bold;
     }
 }

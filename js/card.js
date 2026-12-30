@@ -45,6 +45,12 @@ export function createCard(item, template) {
     requireElement(".movie-card__spec--availability dd", card).textContent =
         item.isAvailable ? "Доступно" : "Недоступно";
 
+    const description = requireElement(".movie-card__description", card);
+    description.id = `description-${item.id}`;
+    description.textContent = item.description;
+    requireElement('[data-action="toggle-description"]', card)
+        .setAttribute("aria-controls", description.id);
+
     const moreLink = requireElement(".movie-card__more", card);
     moreLink.href = url;
     moreLink.setAttribute("aria-label", `Детальніше про ${item.title}`);

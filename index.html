@@ -26,6 +26,7 @@
       <input type="search" id="site-search" name="q" placeholder="Пошук…">
       <button type="submit">Знайти</button>
     </form>
+    <p class="favorites-counter" aria-live="polite">У вибраному 0 фільмів</p>
   </header>
 
   <main>
@@ -121,27 +122,32 @@
             <p class="movie-card__plot"></p>
             <div class="movie-card__footer">
               <dl class="movie-card__specs">
-              <div class="movie-card__spec movie-card__spec--type">
-                <dt>Тип</dt>
-                <dd></dd>
-              </div>
-              <div class="movie-card__spec movie-card__spec--date">
-                <dt>Прем'єра</dt>
-                <dd><time datetime="2026-01-01"></time></dd>
-              </div>
-              <div class="movie-card__spec movie-card__spec--duration">
-                <dt>Тривалість</dt>
-                <dd><data value=""></data></dd>
-              </div>
-              <div class="movie-card__spec movie-card__spec--watched">
-                <dt>Переглянуто</dt>
-                <dd></dd>
-              </div>
-              <div class="movie-card__spec movie-card__spec--availability">
-                <dt>Статус</dt>
-                <dd></dd>
-              </div>
+                <div class="movie-card__spec movie-card__spec--type">
+                  <dt>Тип</dt>
+                  <dd></dd>
+                </div>
+                <div class="movie-card__spec movie-card__spec--date">
+                  <dt>Прем'єра</dt>
+                  <dd><time datetime="2026-01-01"></time></dd>
+                </div>
+                <div class="movie-card__spec movie-card__spec--duration">
+                  <dt>Тривалість</dt>
+                  <dd><data value=""></data></dd>
+                </div>
+                <div class="movie-card__spec movie-card__spec--watched">
+                  <dt>Переглянуто</dt>
+                  <dd></dd>
+                </div>
+                <div class="movie-card__spec movie-card__spec--availability">
+                  <dt>Статус</dt>
+                  <dd></dd>
+                </div>
               </dl>
+              <div class="movie-card__actions">
+                <button type="button" data-action="favorite" aria-pressed="false">У вибране</button>
+                <button type="button" data-action="toggle-description" aria-expanded="false">Показати опис</button>
+              </div>
+              <p class="movie-card__description" hidden></p>
               <a class="movie-card__more" href="details.html">Детальніше</a>
             </div>
           </article>
