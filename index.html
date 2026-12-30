@@ -9,6 +9,7 @@
   <title>Фільми та серіали – Каталог фільмів</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
 </head>
 
 <body>
@@ -100,393 +101,52 @@
 
     <section id="catalog" class="catalog">
       <h2>Зараз у тренді</h2>
-      <ul class="catalog__list">
+      <ul class="catalog__list"></ul>
 
+      <noscript>
+        <p>Щоб побачити каталог, увімкніть JavaScript у браузері.</p>
+      </noscript>
+
+      <template id="movie-card-template">
         <li>
-          <article class="movie-card" data-type="movie" data-genre="scifi" data-watched="true">
-            <h3><a href="details.html">The Odyssey</a></h3>
-            <img src="images/the-odyssey-300.jpg" srcset="images/the-odyssey-300.jpg 300w,
-                      images/the-odyssey-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер фільму The Odyssey" title="The Odyssey" fetchpriority="high">
+          <article class="movie-card">
+            <h3><a href="details.html"></a></h3>
+            <img src="favicon.ico" alt="" sizes="300px" width="300" height="450" loading="lazy">
             <dl class="movie-card__genre">
               <div class="movie-card__spec movie-card__spec--genre">
                 <dt class="visually-hidden">Жанр</dt>
-                <dd>Фантастика</dd>
+                <dd></dd>
               </div>
             </dl>
-            <p>Після Троянської війни Одіссей вирушає у небезпечну подорож додому до Ітаки, зустрічаючи міфічних істот і
-              випробування. Епічна екранізація Кристофера Нолана.</p>
+            <p class="movie-card__plot"></p>
             <div class="movie-card__footer">
               <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Фільм</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-07-17">17 липня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Тривалість</dt>
-                  <dd><data value="172">172 хв</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Так</dd>
-                </div>
+              <div class="movie-card__spec movie-card__spec--type">
+                <dt>Тип</dt>
+                <dd></dd>
+              </div>
+              <div class="movie-card__spec movie-card__spec--date">
+                <dt>Прем'єра</dt>
+                <dd><time datetime="2026-01-01"></time></dd>
+              </div>
+              <div class="movie-card__spec movie-card__spec--duration">
+                <dt>Тривалість</dt>
+                <dd><data value=""></data></dd>
+              </div>
+              <div class="movie-card__spec movie-card__spec--watched">
+                <dt>Переглянуто</dt>
+                <dd></dd>
+              </div>
+              <div class="movie-card__spec movie-card__spec--availability">
+                <dt>Статус</dt>
+                <dd></dd>
+              </div>
               </dl>
-              <a class="movie-card__more" href="details.html" aria-label="Детальніше про The Odyssey">Детальніше</a>
+              <a class="movie-card__more" href="details.html">Детальніше</a>
             </div>
           </article>
         </li>
-
-        <li>
-          <article class="movie-card" data-type="movie" data-genre="scifi" data-watched="true">
-            <h3><a href="details.html">Project Hail Mary</a></h3>
-            <img src="images/project-hail-mary-300.jpg" srcset="images/project-hail-mary-300.jpg 300w,
-                      images/project-hail-mary-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер фільму Project Hail Mary" title="Project Hail Mary" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Фантастика</dd>
-              </div>
-            </dl>
-            <p>Учитель прокидається самотнім на космічному кораблі й поступово згадує свою місію: врятувати Землю від
-              загадкової загрози.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Фільм</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-03-20">20 березня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Тривалість</dt>
-                  <dd><data value="156">156 хв</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Так</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html"
-                aria-label="Детальніше про Project Hail Mary">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="movie" data-genre="comedy" data-watched="false">
-            <h3><a href="details.html">The Super Mario Galaxy Movie</a></h3>
-            <img src="images/the-super-mario-galaxy-movie-300.jpg" srcset="images/the-super-mario-galaxy-movie-300.jpg 300w,
-                      images/the-super-mario-galaxy-movie-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер фільму The Super Mario Galaxy Movie" title="The Super Mario Galaxy Movie" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Комедія</dd>
-              </div>
-            </dl>
-            <p>Маріо та його друзі вирушають у нову космічну пригоду, що переносить знайомий світ Nintendo далеко за
-              межі Грибного королівства.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Фільм</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-04-01">1 квітня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Тривалість</dt>
-                  <dd><data value="98">98 хв</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Ні</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html"
-                aria-label="Детальніше про The Super Mario Galaxy Movie">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="movie" data-genre="comedy" data-watched="false">
-            <h3><a href="details.html">Toy Story 5</a></h3>
-            <img src="images/toy-story-5-300.jpg" srcset="images/toy-story-5-300.jpg 300w,
-                      images/toy-story-5-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер фільму Toy Story 5" title="Toy Story 5" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Комедія</dd>
-              </div>
-            </dl>
-            <p>Вуді, Базз і Джессі стикаються з новим викликом, коли у житті Бонні з'являється сучасний гаджет, який
-              змінює звичний світ іграшок.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Фільм</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-06-19">19 червня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Тривалість</dt>
-                  <dd><data value="102">102 хв</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Ні</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html" aria-label="Детальніше про Toy Story 5">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="movie" data-genre="thriller" data-watched="false">
-            <h3><a href="details.html">Disclosure Day</a></h3>
-            <img src="images/disclosure-day-300.jpg" srcset="images/disclosure-day-300.jpg 300w,
-                      images/disclosure-day-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер фільму Disclosure Day" title="Disclosure Day" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Трилер</dd>
-              </div>
-            </dl>
-            <p>Людство отримує доказ існування позаземного життя, після чого світ змушений зіткнутися з правдою, яка
-              може змінити все. Науково-фантастичний трилер Стівена Спілберга.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Фільм</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-06-12">12 червня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Тривалість</dt>
-                  <dd><data value="145">145 хв</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Ні</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html" aria-label="Детальніше про Disclosure Day">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="movie" data-genre="action" data-watched="true">
-            <h3><a href="details.html">Spider-Man: Brand New Day</a></h3>
-            <img src="images/spider-man-brand-new-day-300.jpg" srcset="images/spider-man-brand-new-day-300.jpg 300w,
-                      images/spider-man-brand-new-day-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер фільму Spider-Man: Brand New Day" title="Spider-Man: Brand New Day" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Бойовик</dd>
-              </div>
-            </dl>
-            <p>Пітер Паркер намагається жити самотнім життям супергероя, але поява нової небезпеки змушує його знову
-              вступити в боротьбу.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Фільм</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-07-31">31 липня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Тривалість</dt>
-                  <dd><data value="145">145 хв</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Так</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html"
-                aria-label="Детальніше про Spider-Man: Brand New Day">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="series" data-genre="thriller" data-watched="false">
-            <h3><a href="details.html">His &amp; Hers</a></h3>
-            <img src="images/his-and-hers-300.jpg" srcset="images/his-and-hers-300.jpg 300w,
-                      images/his-and-hers-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер серіалу His &amp; Hers" title="His &amp; Hers" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Трилер</dd>
-              </div>
-            </dl>
-            <p>Журналістка повертається до рідного міста, щоб розслідувати вбивство, а головним слідчим у справі
-              виявляється її відчужений чоловік.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Серіал</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-01-08">8 січня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Серій</dt>
-                  <dd><data value="6">6 серій</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Ні</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html" aria-label="Детальніше про His &amp; Hers">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="series" data-genre="scifi" data-watched="true">
-            <h3><a href="details.html">A Knight of the Seven Kingdoms</a></h3>
-            <img src="images/a-knight-of-the-seven-kingdoms-300.jpg" srcset="images/a-knight-of-the-seven-kingdoms-300.jpg 300w,
-                      images/a-knight-of-the-seven-kingdoms-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер серіалу A Knight of the Seven Kingdoms" title="A Knight of the Seven Kingdoms" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Фантастика</dd>
-              </div>
-            </dl>
-            <p>За століття до подій «Гри престолів» лицар Дунк і його юний зброєносець Ег мандрують Вестеросом та
-              потрапляють у небезпечні пригоди.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Серіал</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-01-18">18 січня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Серій</dt>
-                  <dd><data value="6">6 серій</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Так</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html"
-                aria-label="Детальніше про A Knight of the Seven Kingdoms">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="series" data-genre="scifi" data-watched="false">
-            <h3><a href="details.html">Wonder Man</a></h3>
-            <img src="images/wonder-man-300.jpg" srcset="images/wonder-man-300.jpg 300w,
-                      images/wonder-man-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер серіалу Wonder Man" title="Wonder Man" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Фантастика</dd>
-              </div>
-            </dl>
-            <p>Невдачливий актор Саймон Вільямс отримує шанс зіграти супергероя, але поступово виявляє, що сам володіє
-              надзвичайними здібностями.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Серіал</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-01-27">27 січня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Серій</dt>
-                  <dd><data value="8">8 серій</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Ні</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html" aria-label="Детальніше про Wonder Man">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-        <li>
-          <article class="movie-card" data-type="series" data-genre="drama" data-watched="false">
-            <h3><a href="details.html">East of Eden</a></h3>
-            <img src="images/east-of-eden-300.jpg" srcset="images/east-of-eden-300.jpg 300w,
-                      images/east-of-eden-600.jpg 600w" sizes="300px" width="300" height="450"
-              alt="Постер серіалу East of Eden" title="East of Eden" loading="lazy">
-            <dl class="movie-card__genre">
-              <div class="movie-card__spec movie-card__spec--genre">
-                <dt class="visually-hidden">Жанр</dt>
-                <dd>Драма</dd>
-              </div>
-            </dl>
-            <p>Масштабна історія родини Трасків розгортається на тлі Каліфорнії початку XX століття, а життя двох братів
-              назавжди змінює загадкова Кеті.</p>
-            <div class="movie-card__footer">
-              <dl class="movie-card__specs">
-                <div class="movie-card__spec movie-card__spec--type">
-                  <dt>Тип</dt>
-                  <dd>Серіал</dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--date">
-                  <dt>Прем'єра</dt>
-                  <dd><time datetime="2026-10-01">1 жовтня 2026</time></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--duration">
-                  <dt>Серій</dt>
-                  <dd><data value="7">7 серій</data></dd>
-                </div>
-                <div class="movie-card__spec movie-card__spec--watched">
-                  <dt>Переглянуто</dt>
-                  <dd>Ні</dd>
-                </div>
-              </dl>
-              <a class="movie-card__more" href="details.html" aria-label="Детальніше про East of Eden">Детальніше</a>
-            </div>
-          </article>
-        </li>
-
-      </ul>
+      </template>
     </section>
 
     <section id="favorites">
@@ -532,7 +192,7 @@
     <p>&copy; 2026 Гуменюк Андрій</p>
     <p>Постери належать їхнім правовласникам.</p>
   </footer>
-  <script type="module" src="js/checks.js"></script>
+
 </body>
 
 </html>

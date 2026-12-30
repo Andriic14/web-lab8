@@ -975,3 +975,23 @@
         white-space: nowrap;
     }
 }
+/* Стан «недоступно» (ЛР8) */
+@layer components {
+    .movie-card__spec--availability {
+        flex: 0 1 auto;
+        font-size: 0.875rem;
+    }
+
+    .movie-card[data-available="false"] .movie-card__spec--availability dd {
+        padding: var(--space-xs) var(--space-s);
+        border: 1px solid var(--color-danger);
+        border-radius: var(--radius-pill);
+        background-color: var(--color-danger-bg);
+        color: var(--color-danger);
+        font-weight: bold;
+    }
+
+    .movie-card[data-available="false"] img {
+        filter: grayscale(1);
+    }
+}
