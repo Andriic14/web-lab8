@@ -1021,3 +1021,25 @@
         font-weight: bold;
     }
 }
+
+/* Контейнер динамічного вмісту не порушує сітку деталей (ЛР8) */
+@layer components {
+    .details__content {
+        display: contents;
+    }
+
+    .details__content>* {
+        grid-column: 1 / -1;
+        min-inline-size: 0;
+    }
+
+    .details__content>.details-top__media,
+    .details__content>.details-top__info {
+        grid-column: auto;
+    }
+
+    .details__content>.details-top__media {
+        justify-self: center;
+        inline-size: 100%;
+    }
+}

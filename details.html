@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Spider-Man: Brand New Day: повний опис фільму, його характеристики, порівняння з попередніми фільмами про Людину-павука та форма відгуку.">
-  <title>Spider-Man: Brand New Day – Каталог фільмів</title>
+  <meta name="description" content="Опис, характеристики та форма відгуку для фільму або серіалу з каталогу.">
+  <title>Деталі – Каталог фільмів</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/details-page.js"></script>
 </head>
 
 <body>
@@ -32,110 +32,22 @@
       <ol>
         <li><a href="index.html">Каталог</a></li>
         <li><a href="index.html#catalog">Зараз у тренді</a></li>
-        <li aria-current="page">Spider-Man: Brand New Day</li>
+        <li aria-current="page">Позиція</li>
       </ol>
     </nav>
 
-    <h1>Spider-Man: Brand New Day</h1>
+    <div id="details-content" class="details__content"></div>
 
-    <nav class="page-nav" aria-label="На цій сторінці">
-      <ul>
-        <li><a href="#description">Опис</a></li>
-        <li><a href="#characteristics">Характеристики</a></li>
-        <li><a href="#comparison">Порівняння</a></li>
-        <li><a href="#review">Відгук</a></li>
-      </ul>
-    </nav>
-
-    <figure class="details-top__media">
-      <picture>
-        <source type="image/avif" srcset="images/spider-man-brand-new-day-600.avif">
-        <source type="image/webp" srcset="images/spider-man-brand-new-day-600.webp">
-        <img src="images/spider-man-brand-new-day-600.jpg"
-          alt="Постер фільму Spider-Man: Brand New Day: крупний план червоної маски Людини-павука, в лінзі якої відбивається обличчя жінки на тлі міста"
-          width="600" height="900" fetchpriority="high">
-      </picture>
-      <figcaption>Офіційний постер фільму до прем'єри 31 липня 2026 року</figcaption>
-    </figure>
-    <section id="characteristics" class="details-top__info">
-      <h2>Характеристики</h2>
-      <dl class="specs">
-        <dt>Тип</dt>
-        <dd>Фільм</dd>
-        <dt>Жанр</dt>
-        <dd>Бойовик</dd>
-        <dt>Прем'єра</dt>
-        <dd><time datetime="2026-07-31">31 липня 2026</time></dd>
-        <dt>Тривалість</dt>
-        <dd><data value="145">145 хв</data></dd>
-        <dt>Переглянуто</dt>
-        <dd>Так</dd>
-      </dl>
-    </section>
-
-    <section id="description" class="prose">
-      <h2>Опис</h2>
-      <p><cite>Spider-Man: Brand New Day</cite> – четверта самостійна стрічка про Людину-павука з Томом Голландом у
-        ролі
-        Пітера Паркера та частина кіновсесвіту <abbr title="Marvel Cinematic Universe">MCU</abbr>. Режисер фільму –
-        Дестін Деніел Креттон, який раніше зняв <cite>Shang-Chi and the Legend of the Ten Rings</cite>, а три
-        попередні
-        фільми зняв Джон Воттс.</p>
-      <p>Дія відбувається через чотири роки після подій <cite>Spider-Man: No Way Home</cite>. Пітер Паркер живе
-        <em>самотньо</em> й намагається бути супергероєм без чиєїсь підтримки, але нова небезпека змушує його знову
-        вступити в боротьбу.
-      </p>
-      <p>Прем'єра відбулася <time datetime="2026-07-31">31 липня 2026</time>. Тривалість фільму – 145 хвилин, а в США
-        він отримав вікову категорію PG-13.</p>
-    </section>
-
-    <section id="comparison">
-      <h2>Порівняння з попередніми фільмами</h2>
-      <table class="data-table">
-        <caption>Фільми про Людину-павука з Томом Голландом у головній ролі</caption>
-        <thead>
-          <tr>
-            <th scope="col">Фільм</th>
-            <th scope="col">Рік виходу</th>
-            <th scope="col">Режисер</th>
-            <th scope="col">Тривалість</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row"><cite>Spider-Man: Homecoming</cite></th>
-            <td>2017</td>
-            <td>Джон Воттс</td>
-            <td><data value="133">133 хв</data></td>
-          </tr>
-          <tr>
-            <th scope="row"><cite>Spider-Man: Far From Home</cite></th>
-            <td>2019</td>
-            <td>Джон Воттс</td>
-            <td><data value="129">129 хв</data></td>
-          </tr>
-          <tr>
-            <th scope="row"><cite>Spider-Man: No Way Home</cite></th>
-            <td>2021</td>
-            <td>Джон Воттс</td>
-            <td><data value="148">148 хв</data></td>
-          </tr>
-          <tr>
-            <th scope="row"><cite>Spider-Man: Brand New Day</cite></th>
-            <td>2026</td>
-            <td>Дестін Деніел Креттон</td>
-            <td><data value="145">145 хв</data></td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+    <noscript>
+      <p>Щоб побачити інформацію про позицію, увімкніть JavaScript у браузері.</p>
+    </noscript>
 
     <section id="review" aria-labelledby="review-title">
       <h2 id="review-title">Відгук</h2>
-      <p>Поділіться враженнями про фільм. Поля з позначкою «обов'язкове» потрібно заповнити.</p>
+      <p>Поділіться враженнями про переглянуте. Поля з позначкою «обов'язкове» потрібно заповнити.</p>
 
       <form class="form form--grid" id="review-form" action="details.html" method="get">
-        <input name="filmCode" type="hidden" value="MOV-0006">
+        <input name="filmCode" type="hidden" value="">
 
         <fieldset>
           <legend>Про вас</legend>
